@@ -1,4 +1,4 @@
-import { ReactNode } from 'react';
+/*import { ReactNode } from 'react';
 import { View, Text, StyleProp, ViewStyle } from 'react-native';
 import Ripple from 'react-native-material-ripple';
 
@@ -26,4 +26,4 @@ export default function Button({ type = 'filled', text, onPress, children, style
             </View>
         </Ripple>
     );
-}
+}*/

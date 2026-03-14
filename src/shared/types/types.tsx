@@ -12,10 +12,10 @@ import GroupSvg from '../../assets/group.svg';
 export const icons = {
     add: AddSvg,
     logout: LogoutSvg,
-    setting: SettingsSvg,
+    settings: SettingsSvg,
     home: HomeSvg,
     img: ImgSvg,
-    chats: ChatSvg,
+    chat: ChatSvg,
     group: GroupSvg,
 } as const;
 
@@ -32,3 +32,7 @@ export type ImgProps = {
     size?: number;
     style?: StyleProp<ImageStyle>;
 };
+
+export type NavsProps = {
+    route: any;
+}

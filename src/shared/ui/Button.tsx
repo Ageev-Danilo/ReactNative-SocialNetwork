@@ -1,22 +1,22 @@
-/*import { ReactNode } from 'react';
+import { ReactNode } from 'react';
 import { View, Text, StyleProp, ViewStyle } from 'react-native';
 import Ripple from 'react-native-material-ripple';
 
 import { BASE } from '../consts';
 
 
-export default function Button({ type = 'filled', text, onPress, children, style }: { type?: 'filled' | 'outlined' | 'icon', text?: string; onPress?: () => void; children?: ReactNode, style?: StyleProp<ViewStyle> }) {
+export default function Button({ type = 'fill', text, onPress, children, style }: { type?: 'fill' | 'icon' | 'outline', text?: string; onPress?: () => void; children?: ReactNode, style?: StyleProp<ViewStyle> }) {
     const buttonStyle = [
-        type === 'filled' && BASE.filled,
-        type === 'outlined' && BASE.outlined,
+        type === 'fill' && BASE.fill,
         type === 'icon' && BASE.icon,
+        type === 'outline' && BASE.outline,
         style,
     ].filter(Boolean);
 
     const textStyle = [
-        type === 'filled' && BASE.filledText,
-        type === 'outlined' && BASE.outlinedText,
+        type === 'fill' && BASE.fillText,
         type === 'icon' && BASE.iconText,
+        type === 'outline' && BASE.outlineText,
     ].filter(Boolean);
     
     return (
@@ -26,4 +26,4 @@ export default function Button({ type = 'filled', text, onPress, children, style
             </View>
         </Ripple>
     );
-}*/
+}
